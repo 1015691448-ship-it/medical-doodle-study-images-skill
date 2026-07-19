@@ -1,0 +1,4 @@
+interface:
+  display_name: "医学手绘考点海报"
+  short_description: "调用 imagegen 生成层级清晰的高质量医学手绘考点海报。"
+  default_prompt: "先整理知识树，再调用 imagegen 生成高质量医学手绘考点海报：一级/二级/三级知识用不同编号和版式，包含医学简笔画、清晰标注、口诀、表格/导图和临床考点。"
